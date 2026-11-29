@@ -234,16 +234,6 @@ body
 
 @media (min-width: 768px)
 {
-  .category
-  {
-    scroll-margin-top: 90px;
-  }
-
-  .cards
-  {
-    grid-template-columns: 1fr 1fr;
-  }
-
   .reviews
   {
     grid-template-columns: 1fr 1fr 1fr;
@@ -252,11 +242,6 @@ body
 
 @media (min-width: 992px)
 {
-  .cards
-  {
-    grid-template-columns: 1fr 1fr 1fr;
-  }
-
   .footer
   {
     display: flex;
@@ -292,4 +277,32 @@ body
 .navbar .nav-link:hover
 {
   color: #ffb703;
+}
+
+.card
+{
+  border-radius: 15px;
+  transition: transform 0.3s;
+}
+
+.card:hover
+{
+  transform: scale(1.03);
+}
+
+.card-img-top
+{
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-title
+{
+  color: #0b3d66;
+}
+
+.price
+{
+  font-weight: bold;
+  color: #1d6fa5;
 }
