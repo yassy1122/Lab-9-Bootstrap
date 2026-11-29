@@ -10,65 +10,7 @@ body
   font-family: Arial, sans-serif;
   background-color: #f2f6fa;
   color: #1c2833;
-  padding-top: 97px;
-}
-
-.navbar
-{
-  position: fixed;
-  width: 100%;
-  top: 0;
-  left: 0;
-  text-align: center;
-  padding: 10px;
-  background-color: #0b3d66;
-  color: white;
-  z-index: 10;
-  border-bottom: 4px solid #ffb703;
-}
-
-.logo
-{
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 22px;
-  font-weight: bold;
-  color: #ffb703;
-  text-decoration: none;
-}
-
-.logo img
-{
-  width: 36px;
-}
-
-.menu
-{
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  margin-top: 5px;
-}
-
-.menu a
-{
-  color: white;
-  padding: 5px 10px;
-  text-decoration: none;
-}
-
-.menu a:hover
-{
-  background-color: #ffb703;
-  color: #0b3d66;
-  border-radius: 15px;
-}
-
-.menu a.active
-{
-  background-color: #1d6fa5;
-  border-radius: 15px;
+  padding-top: 60px;
 }
 
 .hero
@@ -321,24 +263,6 @@ body
 
 @media (min-width: 768px)
 {
-  body
-  {
-    padding-top: 60px;
-  }
-
-  .navbar
-  {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 10px 30px;
-  }
-
-  .menu
-  {
-    margin-top: 0;
-  }
-
   .category
   {
     scroll-margin-top: 90px;
@@ -398,4 +322,22 @@ body
   {
     width: 100%;
   }
+}
+
+.navbar
+{
+  background-color: #0b3d66;
+  border-bottom: 4px solid #ffb703;
+}
+
+.navbar-brand,
+.navbar-brand:hover
+{
+  color: #ffb703;
+  font-weight: bold;
+}
+
+.navbar .nav-link:hover
+{
+  color: #ffb703;
 }
