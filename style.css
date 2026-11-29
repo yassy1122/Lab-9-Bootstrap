@@ -15,35 +15,7 @@ body
 
 .hero
 {
-  position: relative;
   background-color: #1d6fa5;
-  color: white;
-  text-align: center;
-  padding: 70px 20px;
-}
-
-.badge
-{
-  position: absolute;
-  top: 15px;
-  right: 15px;
-  background-color: #ffb703;
-  color: #0b3d66;
-  font-weight: bold;
-  padding: 5px 12px;
-  border-radius: 20px;
-  font-size: 14px;
-}
-
-.hero h1
-{
-  font-size: 28px;
-  margin-bottom: 10px;
-}
-
-.hero p
-{
-  margin-bottom: 20px;
 }
 
 .btn
